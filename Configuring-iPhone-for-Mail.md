@@ -1,5 +1,5 @@
 1. On your iPhone, go to Settings. 
-2. Click on Mail. ![Accounts](https://drive.google.com/file/d/1SQkXVxk9mAWIi86raFp7v_SoWJq95YFI/view)
+2. Click on Mail. ![](https://drive.google.com/file/d/1SQkXVxk9mAWIi86raFp7v_SoWJq95YFI/view)
 3. Click on Accounts. 
 4. Click on Add Account. 
 5. Click on Other. 
